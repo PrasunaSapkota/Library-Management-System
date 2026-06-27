@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ExpenseTrackerAPI.DAL\LibraryManagementAPI.DAL.csproj" />
+    <ProjectReference Include="..\ExpenseTrackerAPI.Entity\LibraryManagementAPI.Entity.csproj" />
+  </ItemGroup>
+
+</Project>
